@@ -1,0 +1,31 @@
+PROJECT-03: TERRAFORM AWS DEPLOYMENT EVIDENCE
+
+Deployment result:
+Apply complete! Resources: 13 added, 0 changed, 0 destroyed.
+
+Terraform version:
+Terraform v1.10.5
+
+AWS region:
+ap-south-1
+
+
+Outputs:
+
+ec2_instance_id = "i-0133179cfff549175"
+ec2_public_ip = "13.235.208.196"
+iam_role_name = "project-03-ec2-role"
+
+public_subnet_ids = [
+  "subnet-09dd2493a40ed75bb",
+  "subnet-09a14128c29df1eed",
+]
+
+vpc_id = "vpc-059a229cf73a55c3e"
+website_url = "http://13.235.208.196"
+
+Remote backend:
+S3 bucket: project03-tfstate-359850485215-ap-south-1
+State key: project-03/terraform.tfstate
+Region: ap-south-1
+Locking: S3 lockfile enabled

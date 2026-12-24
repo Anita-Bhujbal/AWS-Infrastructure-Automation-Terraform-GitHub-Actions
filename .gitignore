@@ -1,0 +1,39 @@
+# Terraform working files
+.terraform/
+**/.terraform/*
+
+# Terraform state
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+
+# Terraform plans
+*.tfplan
+plan.out
+
+# Sensitive variable files
+terraform.tfvars
+*.auto.tfvars
+
+# Crash logs
+crash.log
+crash.*.log
+
+# CLI configuration and credentials
+.terraformrc
+terraform.rc
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Project archives and temporary files
+*.tar.gz
+*.zip
+*.tmp
+
+# Terraform plans and state backups
+*.out
+*.backup
