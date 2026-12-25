@@ -1,5 +1,11 @@
 PROJECT-03: TERRAFORM AWS DEPLOYMENT EVIDENCE
 
+Deployment date:
+25 December 2026
+
+Deployment method:
+GitHub Actions using Terraform and AWS OIDC
+
 Deployment result:
 Apply complete! Resources: 13 added, 0 changed, 0 destroyed.
 
@@ -9,23 +15,39 @@ Terraform v1.10.5
 AWS region:
 ap-south-1
 
+AWS Infrastructure Outputs:
 
-Outputs:
-
-ec2_instance_id = "i-0133179cfff549175"
-ec2_public_ip = "13.235.208.196"
+ec2_instance_id = "i-0c14ce69088155780"
+ec2_public_ip = "65.0.225.101"
 iam_role_name = "project-03-ec2-role"
 
 public_subnet_ids = [
-  "subnet-09dd2493a40ed75bb",
-  "subnet-09a14128c29df1eed",
+  "subnet-02812dc689e6dfe0e",
+  "subnet-0052c581c5ef6fe02"
 ]
 
-vpc_id = "vpc-059a229cf73a55c3e"
-website_url = "http://13.235.208.196"
+vpc_id = "vpc-0cfb72e92f9789ad0"
+website_url = "http://65.0.225.101"
 
-Remote backend:
+Website Verification:
+Successful - Nginx landing page returned HTTP response.
+
+GitHub Actions:
+Terraform CI - Successful
+Terraform Plan - Successful
+Production Approval - Successful
+Terraform Apply - Successful
+Website Verification - Successful
+
+AWS Authentication:
+GitHub OIDC
+Separate Plan and Apply IAM roles
+
+Terraform Remote Backend:
 S3 bucket: project03-tfstate-359850485215-ap-south-1
 State key: project-03/terraform.tfstate
 Region: ap-south-1
+Encryption: AES-256
+Versioning: Enabled
+Public access: Blocked
 Locking: S3 lockfile enabled
